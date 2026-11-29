@@ -11,20 +11,20 @@ We make a few cool projects
 
 
 ### Repo of the Build:
-#### [Matrix](https://github.com/PoshWeb/Matrix)
-> Matrix Transforms with PowerShell
+#### [Vector](https://github.com/PoshWeb/Vector)
+> Vectors in PowerShell
 ### Recently Updated
 
-* [.github](https://github.com/PoshWeb/.github)
-* [Turtle](https://github.com/PoshWeb/Turtle)
-* [Fun](https://github.com/PoshWeb/Fun)
-* [MarkX](https://github.com/PoshWeb/MarkX)
-* [Wave](https://github.com/PoshWeb/Wave)
-* [xcss](https://github.com/PoshWeb/xcss)
-* [Matrix](https://github.com/PoshWeb/Matrix)
 * [Zippy](https://github.com/PoshWeb/Zippy)
+* [Fun](https://github.com/PoshWeb/Fun)
+* [Wave](https://github.com/PoshWeb/Wave)
+* [Matrix](https://github.com/PoshWeb/Matrix)
 * [Vector](https://github.com/PoshWeb/Vector)
+* [xcss](https://github.com/PoshWeb/xcss)
 * [GitPub](https://github.com/PoshWeb/GitPub)
+* [.github](https://github.com/PoshWeb/.github)
+* [MarkX](https://github.com/PoshWeb/MarkX)
+* [Turtle](https://github.com/PoshWeb/Turtle)
 
 ### All Projects
 | |Projects| |
