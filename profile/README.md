@@ -11,20 +11,20 @@ We make a few cool projects
 
 
 ### Repo of the Build:
-#### [Zippy](https://github.com/PoshWeb/Zippy)
-> Easy Compression in PowerShell
+#### [Fun](https://github.com/PoshWeb/Fun)
+> A Fun PowerShell Server
 ### Recently Updated
 
-* [.github](https://github.com/PoshWeb/.github)
 * [GitPub](https://github.com/PoshWeb/GitPub)
-* [Wave](https://github.com/PoshWeb/Wave)
-* [Vector](https://github.com/PoshWeb/Vector)
-* [Turtle](https://github.com/PoshWeb/Turtle)
 * [Fun](https://github.com/PoshWeb/Fun)
-* [xcss](https://github.com/PoshWeb/xcss)
 * [MarkX](https://github.com/PoshWeb/MarkX)
+* [.github](https://github.com/PoshWeb/.github)
+* [Vector](https://github.com/PoshWeb/Vector)
 * [Zippy](https://github.com/PoshWeb/Zippy)
+* [Turtle](https://github.com/PoshWeb/Turtle)
 * [Matrix](https://github.com/PoshWeb/Matrix)
+* [xcss](https://github.com/PoshWeb/xcss)
+* [Wave](https://github.com/PoshWeb/Wave)
 
 ### All Projects
 | |Projects| |
